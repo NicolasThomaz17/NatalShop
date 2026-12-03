@@ -1,0 +1,2 @@
+id;cliente;status;cupom;pagamento;subtotal;desconto;frete;total;itens
+PED-001;Cliente NatalShop;PAGO;NENHUM;PIX;249.90;0.00;0.00;249.90;ARV01:1
